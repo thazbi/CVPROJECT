@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sajid Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <button id="toggle-theme">🌙 Dark Mode</button>
+
+  <div class="container">
+
+    <header>
+        <img src="sajid landspace.jpg" alt="Sajid" class="profile-pic">
+      <h1>Shaik Sajid</h1>
+      <p>Information Technology Student</p>
+      <section class="summary">
+        <h2>Summary</h2>
+        <p>
+          I am a passionate and hardworking Information Technology student currently pursuing my B.Tech 
+          at Kalasalingam Academy of Research and Education (2022-2026 batch). With strong skills in programming, 
+          web development, mobile app development, and blockchain, I love building innovative solutions. 
+          I have worked on projects like the Women's Safety App, Email Spam Detection System, Smart Meter, and SHEMS.
+        </p>
+      </section>
+    </header>
+
+    <aside>
+      <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:sajidshaik27522@gmail.com">sajidshaik27522@gmail.com</a></p>
+        <p>Phone: 8121410944</p>
+        <p>Location: Kovur, Nellore Dt, Andhra Pradesh</p>
+        <p><a href="https://sajid-ai-portfolio.lovable.app/">Portfolio</a></p>
+        <p><a href="https://www.linkedin.com/in/shaik-sajid-65072a32a/">LinkedIn</a></p>
+      </section>
+
+      <section class="education">
+        <h2>Education</h2>
+        <p><strong>B.Tech in IT</strong><br>
+           Kalasalingam Academy of Research and Education (2022–2026)<br>
+           CGPA: 7.04</p>
+        <p><strong>Senior Secondary</strong><br>
+           TNC Jr College – 646/1000</p>
+        <p><strong>Secondary</strong><br>
+           St'Pauls EM High School – 446/600</p>
+      </section>
+    </aside>
+
+    <main>
+      <section class="projects">
+        <h2>Projects</h2>
+
+        <article>
+          <h3>Women's Safety App</h3>
+          <p>Developed a mobile app with shake detection, emergency call, and SMS alert features. 
+             Designed a responsive UI, integrated Firebase backend, and implemented location sharing. 
+             Submitted to ICICCS-2025 International Conference.</p>
+        </article>
+
+        <article>
+          <h3>Email Spam Detection System</h3>
+          <p>Designed a spam detection model using ML. Applied text preprocessing, TF-IDF, 
+             and classification algorithms for improved accuracy. Compared with existing spam filters.</p>
+        </article>
+
+        <article>
+          <h3>Smart Home Peak Usage Alert System</h3>
+          <p>Created an ANN-based system to monitor energy consumption, send real-time alerts, 
+             and give energy-saving recommendations. Visualized data using Matplotlib and aligned with SDGs.</p>
+        </article>
+      </section>
+
+      <section class="skills">
+        <h2>Technical Skills</h2>
+        <h3>Programming Languages</h3>
+        <p>Python, C#</p>
+
+        <h3>Tools & Platforms</h3>
+        <p>Google Colab, Visual Studio Code, Git, Android Studio, MySQL</p>
+
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, Django, Angular.js</p>
+
+        <h3>Version Control</h3>
+        <p>GitHub</p>
+      </section>
+
+       <section class="note">
+        <h2>How  i done this CV Project</h2>
+        <p>
+          This resume website was created using semantic HTML5 tags such as 
+          <code>&lt;header&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;main&gt;</code>, 
+          <code>&lt;section&gt;</code>, and <code>&lt;article&gt;</code> to ensure proper structure 
+          and accessibility. CSS was used to design a clean, transparent background with a 
+          glass-effect style, while Flexbox and Grid were applied to organize the layout. 
+          A dark and light mode toggle was implemented using JavaScript to provide a modern, 
+          user-friendly experience. Additionally, my education, contact details, technical 
+          skills, and project work were carefully formatted to reflect the information in my 
+          original resume. This project demonstrates my ability to combine HTML, CSS, and 
+          JavaScript to build a responsive and interactive personal portfolio.
+        </p>
+      </section>
+    </main>
+
+  </div>
+
+  <footer>
+    <div class="contact-form">
+        <h2>Get in Touch</h2>
+        <form id="email-form">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="tel" id="mobile" name="mobile" placeholder="Mobile Number" required>
+            <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/shaik-sajid-65072a32a/" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/_.itz.sajid_.09/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>&copy; 2026 Shaik Sajid. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById("toggle-theme");
+    btn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      btn.textContent = document.body.classList.contains("dark-mode") 
+        ? "☀️ Light Mode" 
+        : "🌙 Dark Mode";
+    });
+
+    // Email Form Submission
+    const form = document.getElementById("email-form");
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        
+        const name = document.getElementById("name").value;
+        const mobile = document.getElementById("mobile").value;
+        const message = document.getElementById("message").value;
+
+        const subject = encodeURIComponent("Inquiry from Your Resume Website");
+        const body = encodeURIComponent(`Name: ${name}\nMobile: ${mobile}\n\nMessage:\n${message}`);
+        
+        window.location.href = `mailto:sajidshaik27522@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+</body>
+</html>
